@@ -40,7 +40,7 @@ schema:
   salling_api_key: password?
   google_client_id: str?
   google_client_secret: password?
-  google_redirect_uri: url?
+  google_redirect_uri: str?
   vapid_public_key: str?
   vapid_private_key: password?
   vapid_subject: str?
