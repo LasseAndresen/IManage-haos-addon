@@ -1,5 +1,5 @@
 name: "IManage"
-version: "0.4.0"
+version: "0.5.0"
 slug: "imanage"
 description: "Custody-aware, AI-enabled household co-pilot with Danish Kitchen Kiosk."
 url: "https://github.com/LasseAndresen/IManage-haos-addon"
@@ -30,6 +30,9 @@ options:
   vapid_public_key: ""
   vapid_private_key: ""
   vapid_subject: "mailto:imanage@localhost"
+  ha_base_url: ""
+  ha_long_lived_token: ""
+  ha_cast_entity_id: ""
 schema:
   parent_passcode: password?
   session_secret: password?
@@ -44,3 +47,6 @@ schema:
   vapid_public_key: str?
   vapid_private_key: password?
   vapid_subject: str?
+  ha_base_url: str?
+  ha_long_lived_token: password?
+  ha_cast_entity_id: str?
