@@ -1,8 +1,8 @@
-﻿name: "IManage"
+name: "IManage-haos-addon"
 version: "0.6.0"
 slug: "imanage"
 description: "Custody-aware, AI-enabled household co-pilot with Danish Kitchen Kiosk."
-url: "https://github.com/LasseAndresen/IManage-haos-addon"
+url: "https://github.com/LasseAndresen/IManage"
 arch:
   - aarch64
   - amd64
